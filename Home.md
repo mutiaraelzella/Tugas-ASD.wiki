@@ -22,6 +22,7 @@ high = len(list) -1`
 <img width="109" alt="Screenshot 2024-03-05 234628" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/fc85cae4-c61a-48ee-b20f-441b9da2cd96">
 
 `#Cari Elemen Tengah
+
 mid = (low + high)/2
 guess = list[mid]`
 
@@ -31,6 +32,7 @@ guess = list[mid]`
 <img width="117" alt="Screenshot 2024-03-05 235341" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/7633bc3e-a58c-443f-aedb-f851b5dde1f5">
 
 `#Implementasi 
+
 def binary_search(list, item):
   low = 0
   high = len(list)-1
