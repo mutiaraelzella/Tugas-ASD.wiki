@@ -29,7 +29,8 @@ guess = list[mid]`
 
 <img width="117" alt="Screenshot 2024-03-05 235341" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/7633bc3e-a58c-443f-aedb-f851b5dde1f5">
 
-<img width="259" alt="Screenshot 2024-03-06 002011" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/cb6da7ab-2612-49a8-8b1a-43b12c0c4c4f">
 
-`print(binary_search(my_list, -1))`
+
+<img width="267" alt="image" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/7894c035-34c7-4ec9-9ecf-dd5a4f966b14">
+
 
