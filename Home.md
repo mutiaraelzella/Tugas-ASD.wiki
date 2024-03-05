@@ -1,6 +1,7 @@
 **MENGENAL SIMPLE SEARCH & BINARY SEARCH**
 
 Chapter 1: Introduction to Algorithms
+
 Algoritma bisa didefinisikan sebagai sekumpulan instruksi untuk menyelesaikan suatu task atau suatu tugas tertentu. Disini akan membahas sejumlah algoritma yang sengaja dipilih karena beberapa alasan alasan pertama adalah karena algoritma tersebut cepat lalu karena algoritma tersebut juga menyelesaikan problem-problem yang cukup menarik atau kombinasi dari keduanya. Disini kita juga tidak hanya mempelajari pyhton saja melainkan juga mempelajari bahasa pemrograman lainnya. 
 
 **Binary Search** merupakan sebuah teknik pencarian data dengancara berulang kali membagi separuh dari jumlah data yang dicari sampai sehingga memperkecil lokasi pencarian menjadi satu data. Dengan teknik ini kita akan membuang setengah dari jumlah data. Apabila ditemukan kecocokan data maka program akan mengembalikan output, jika tidak pencarian akan terus berlanjut hingga akhir dari pembagian jumlah data tersebut. Binary search ini sendiri merupakan suatu algoritma dimana inputan dari algoritma ini adalah suatu list yang terdiri dari sejumlah elemen yang terurut. 
