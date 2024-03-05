@@ -1,12 +1,15 @@
 # 1.1 Definisi Running Time
 
-Running Time merupakan jumlah waktu yang digunakan untuk mengeksekusi seluruh operasi di dalam suatu algoritma. Running Time biasanya dinyatakan dengan **T(_n_)**, dimana **_n_** adalah ukuran input.
+**Running Time** merupakan jumlah waktu yang digunakan untuk mengeksekusi seluruh operasi di dalam suatu algoritma. Running Time biasanya dinyatakan dengan **T(_n_)**, dimana **_n_** adalah ukuran input.
 
 # 1.2 Apa itu Big O Notation
 **Big O Notation** adalah sebuah cara atau metode untuk melakukan analisa terhadap sebuah algoritma pemrograman terhadap waktu eksekusi. Tentang seberapa efisien dan kompleksitas barisan kode dalam dimensi waktu. Di dalam sebuah program komputer pada umumnya, kita sudah lazim dengan istilah masukan-proses-keluaran.
+
 **O(1)-Constant Time** artinya banyaknya input yang diberikan kepada sebuah algoritma, tidak akan mempengaruhi waktu proses (runtime) dari algoritma tersebut.
+
 **O(log n)-Logarithmic Time** artinya ketika kita memberikan input sebesar **_n_** terhadap sebuah fungsi, jumlah tahapan yang dilakukan oleh fungsi tersebut berkurang berdasarkan suatu faktor. Salah satu contohnya adalah algoritma Binary Search.
 **Binary Search** adalah algoritma yang kita gunakan dalam mencari posisi nilai dari suatu array dengan cara ‘mengeliminasi’ setengah dari array input untuk mempercepat proses pencarian.
+
 **O(n)-Linear Time** adalah ketika runtime dari fungsi kita berbanding lurus dengan jumlah input yang diberikan.
 
 **O(n^2)-Quadratic Time** adalah ketika runtime dari fungsi kita adalah sebesar n^2, dimana n adalah jumlah input dari fungsi tersebut. Hal tersebut bisa terjadi karena kita menjalankan fungsi linear didalam fungsi linear (n*n).
