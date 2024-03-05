@@ -29,8 +29,7 @@ guess = list[mid]`
 
 <img width="117" alt="Screenshot 2024-03-05 235341" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/7633bc3e-a58c-443f-aedb-f851b5dde1f5">
 
-`#Implementasi
-def binary_search(list, item): 
+`def binary_search(list, item): 
   low = 0 
   high = len(list)-1
 
