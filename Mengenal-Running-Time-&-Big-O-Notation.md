@@ -8,7 +8,10 @@
 **O(1)-Constant Time** artinya banyaknya input yang diberikan kepada sebuah algoritma, tidak akan mempengaruhi waktu proses (runtime) dari algoritma tersebut.
 
 **O(log n)-Logarithmic Time** artinya ketika kita memberikan input sebesar **_n_** terhadap sebuah fungsi, jumlah tahapan yang dilakukan oleh fungsi tersebut berkurang berdasarkan suatu faktor. Salah satu contohnya adalah algoritma Binary Search.
+
 **Binary Search** adalah algoritma yang kita gunakan dalam mencari posisi nilai dari suatu array dengan cara ‘mengeliminasi’ setengah dari array input untuk mempercepat proses pencarian.
+
+<img width="284" alt="image" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/ac7f5478-82ee-4fda-8a0c-3c7bd422ba17">
 
 **O(n)-Linear Time** adalah ketika runtime dari fungsi kita berbanding lurus dengan jumlah input yang diberikan.
 
@@ -19,7 +22,6 @@
 <img width="392" alt="image" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/9ba3aa1e-624c-4ec0-ab4e-fb08973b8f4b">
 
 
-<img width="284" alt="image" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/ac7f5478-82ee-4fda-8a0c-3c7bd422ba17">
 
 
 
