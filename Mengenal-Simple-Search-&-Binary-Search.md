@@ -1,6 +1,4 @@
-**MENGENAL SIMPLE SEARCH & BINARY SEARCH**
-
-Chapter 1: Introduction to Algorithms
+# Introduction to Algorithms
 
 **Algoritma** bisa didefinisikan sebagai sekumpulan instruksi untuk menyelesaikan suatu task atau suatu tugas tertentu. Disini akan membahas sejumlah algoritma yang sengaja dipilih karena beberapa alasan alasan pertama adalah karena algoritma tersebut cepat lalu karena algoritma tersebut juga menyelesaikan problem-problem yang cukup menarik atau kombinasi dari keduanya. Disini kita juga tidak hanya mempelajari pyhton saja melainkan juga mempelajari bahasa pemrograman lainnya. 
 
