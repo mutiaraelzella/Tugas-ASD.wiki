@@ -30,21 +30,33 @@ guess = list[mid]`
 <img width="117" alt="Screenshot 2024-03-05 235341" src="https://github.com/mutiaraelzella/Tugas-ASD/assets/162337785/7633bc3e-a58c-443f-aedb-f851b5dde1f5">
 
 `def binary_search(list, item): `
+
  ` low = 0 `
+
   `high = len(list)-1`
 
  ` while low <= high: `
+
     `mid = (low + high)//2 `
+
     `guess = list[mid]` 
-    `if guess == item:` 
+
+    `if guess == item:`
+ 
       `return mid `
-    `if guess > item:` 
+
+    `if guess > item:`
+ 
       `high = mid -1` 
+
    ` else:` 
+
       `low = mid + 1` 
+
   `return None`
 
 `my_list = [1,3,5,7,9]` 
+
 `print(binary_search(my_list, 3))`
 
 `print(binary_search(my_list, -1))`
